@@ -6,16 +6,16 @@
     <meta name="theme-color" content="#10100f" />
     <meta
       name="description"
-      content="Parichay Mago — computer science student building ML systems, GPU accelerated software, and thoughtful products."
+      content="Parichay Mago is a research engineer at Parsewave and a computer science student at GTBIT. His work includes language model evaluation, speech synthesis, and ML systems."
     />
-    <title>Parichay Mago — ML Systems Engineer</title>
+    <title>Parichay Mago — Research Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
   <body>
     <canvas class="motion-canvas" id="motion-canvas" aria-hidden="true"></canvas>
@@ -31,6 +31,7 @@
         <nav class="nav-links" aria-label="Primary navigation">
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
           <a href="#projects">Projects</a>
         </nav>
       </header>
@@ -41,7 +42,7 @@
             <p class="eyebrow"><span class="status-dot"></span> ML systems · New Delhi, India</p>
             <h1 id="hero-title">Parichay <em>Mago</em></h1>
             <p class="hero-intro">
-              I’m a computer science student working on deep learning, GPU acceleration, and full-stack software.
+              I’m a research engineer at Parsewave and a computer science student at GTBIT. I build environments for training and evaluating language model agents.
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
@@ -78,30 +79,10 @@
           <div class="about-grid">
             <h2 id="about-title">About <span>me</span></h2>
             <div class="about-body">
-              <p class="lead">I like building things from scratch to understand how they work.</p>
-              <p>I’ve built a transformer in PyTorch and written a CUDA kernel for matrix multiplication. During my internships, I also built and deployed serverless APIs.</p>
+              <p class="lead">I’m interested in how models behave when the test conditions change.</p>
+              <p>In speech, I’ve studied how well emotion classifiers handle a speaker they haven’t heard before. In systems, I’ve built an automatic differentiation library and written CUDA kernels for matrix multiplication.</p>
               <a class="arrow-link" href="mailto:parichaymago20@gmail.com">Start a conversation <span>↗</span></a>
             </div>
-          </div>
-          <div class="capability-grid">
-            <article class="capability-card">
-              <span class="card-index">01</span>
-              <h3>Deep learning</h3>
-              <p>Transformers, diffusion models, GANs, word embeddings, and the craft of evaluating models well.</p>
-              <div class="card-tags"><span>PyTorch</span><span>JAX</span><span>Scikit-learn</span></div>
-            </article>
-            <article class="capability-card featured-capability">
-              <span class="card-index">02</span>
-              <h3>ML systems</h3>
-              <p>Turning algorithms into dependable systems with custom kernels, parallel computation, and clean interfaces.</p>
-              <div class="card-tags"><span>CUDA</span><span>Triton</span><span>cuBLAS</span></div>
-            </article>
-            <article class="capability-card">
-              <span class="card-index">03</span>
-              <h3>Software engineering</h3>
-              <p>Building the reliable product layer around ambitious ideas, from APIs to databases to developer tools.</p>
-              <div class="card-tags"><span>Python</span><span>TypeScript</span><span>Rust</span></div>
-            </article>
           </div>
         </section>
 
@@ -111,15 +92,15 @@
           </div>
           <div class="timeline">
             <article class="timeline-item">
-              <div class="timeline-date">DEC 2023 — MAR 2024</div>
+              <div class="timeline-date">JUN 2026 — PRESENT</div>
               <div class="timeline-marker"><span></span></div>
               <div class="timeline-content">
-                <p class="role-type">01 / Internship</p>
-                <h3>ML Engineering Intern <span>×</span> Cognitii Learning</h3>
+                <p class="role-type">Core Contributor · Remote</p>
+                <h3>Research Engineer at Parsewave</h3>
                 <ul>
-                  <li>Worked with learning-disability datasets to identify behavioral patterns and learning preferences for personalization research.</li>
-                  <li>Collaborated with special-education and research teams to define features for personalization models.</li>
-                  <li>Deployed serverless APIs on Google Cloud and AWS to connect ML components with production.</li>
+                  <li>Built post-training data pipelines and reinforcement learning environments for agents that use computers and search the web. Tasks have deterministic reward checks, and runs can be replayed.</li>
+                  <li>Built agent benchmarks for SystemC/TLM-2.0 virtual prototypes and embedded firmware. Recorded runs on hardware to check timing and repeatability.</li>
+                  <li>Evaluated language models on multi-step tasks and used failures in long-context reasoning and tool use to select post-training data.</li>
                 </ul>
               </div>
             </article>
@@ -127,13 +108,48 @@
               <div class="timeline-date">MAR 2025 — JUN 2025</div>
               <div class="timeline-marker"><span></span></div>
               <div class="timeline-content">
-                <p class="role-type">02 / Internship</p>
-                <h3>Full Stack Engineering Intern <span>×</span> Mojo Web Technologies</h3>
+                <p class="role-type">India</p>
+                <h3>Full Stack Developer at Mojo Web Technology</h3>
                 <ul>
                   <li>Built and deployed serverless backend functions in TypeScript to support scalable workflow automation.</li>
                   <li>Designed and maintained PostgreSQL schemas for production features and optimized application-level performance.</li>
                 </ul>
               </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">DEC 2023 — MAR 2024</div>
+              <div class="timeline-marker"><span></span></div>
+              <div class="timeline-content">
+                <p class="role-type">Internship · India</p>
+                <h3>AI / ML Intern at Cognitii Learning Solutions</h3>
+                <ul>
+                  <li>Built data and modeling pipelines for learning-disability datasets. Used feedback from users to evaluate model behavior and helped integrate the models with cloud APIs.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="about section-pad" id="research" aria-labelledby="research-title">
+          <h2 id="research-title">Research</h2>
+          <div class="capability-grid">
+            <article class="capability-card">
+              <p class="project-kind">Language models</p>
+              <h3>IndicSafeLM</h3>
+              <p>Our team trained a 41.6M-parameter language model for Hindi, Bengali, and Tamil. After reinforcement learning, the share of responses flagged as unsafe by our automated evaluation fell from 25.7% to 5.5%.</p>
+              <a class="arrow-link" href="https://github.com/ParichayMago/IndicSafeLM">IndicSafeLM on GitHub</a>
+            </article>
+            <article class="capability-card">
+              <p class="project-kind">Speech synthesis</p>
+              <h3>Phoneme timing in synthetic speech</h3>
+              <p>I compared three ways to lengthen speech generated by FastSpeech 2. On 500 LJSpeech texts at 1.2× duration, all three had word error rates between 6.81% and 6.87%.</p>
+              <div class="card-tags"><span>Manuscript in preparation</span></div>
+            </article>
+            <article class="capability-card">
+              <p class="project-kind">3D imaging</p>
+              <h3>Particle classification in cryo-ET</h3>
+              <p>Shifting a particle crop by 4 nm reduced balanced classification accuracy from 70.5% to 50.3% across seven held-out scans. Adding a shifted crop during training brought it back to 55.4%.</p>
+              <a class="arrow-link" href="https://github.com/ParichayMago/cryoet-crop-centering">Cryo-ET study on GitHub</a>
             </article>
           </div>
         </section>
@@ -142,14 +158,24 @@
           <div class="section-heading-row projects-heading">
             <h2 id="projects-title">Selected <span>projects</span></h2>
           </div>
+          <div class="speech-projects">
+            <article>
+              <h3><a class="arrow-link" href="https://github.com/ParichayMago/fastspeech2-english-telugu">English and Telugu speech synthesis</a></h3>
+              <p>I trained a separate FastSpeech 2 model for each language. The repository includes checkpoints and audio samples from both.</p>
+            </article>
+            <article>
+              <h3><a class="arrow-link" href="https://github.com/ParichayMago/iiith-speech-assignment-2">Speech emotion recognition and forced alignment</a></h3>
+              <p>I compared audio, text, and combined models on the TESS dataset and built a pipeline to align words and phonemes with their recordings.</p>
+            </article>
+          </div>
           <div class="project-list">
             <article class="project-card project-featured">
               <div class="project-topline"><span>01</span><span>09 / 2025</span></div>
               <div class="project-body">
                 <p class="project-kind">Framework / Deep learning</p>
                 <h3>ZeroGrad</h3>
-                <p class="project-summary">A minimal PyTorch-like framework built from the ground up — tensor ops, autograd, optimizers, and accelerated kernels.</p>
-                <div class="project-footer"><div class="card-tags"><span>NumPy</span><span>Triton</span><span>cuBLAS</span></div><a href="https://github.com/ParichayMago/ZeroGrad/" target="_blank" rel="noreferrer" aria-label="ZeroGrad on GitHub">View project ↗</a></div>
+                <p class="project-summary">A Python library for reverse-mode automatic differentiation and neural networks, tested on MNIST.</p>
+                <div class="project-footer"><div class="card-tags"><span>Python</span><span>Autograd</span></div><a href="https://github.com/ParichayMago/ZeroGrad/" target="_blank" rel="noreferrer" aria-label="ZeroGrad on GitHub">View project ↗</a></div>
               </div>
               <div class="project-art art-zero"><div class="tensor tensor-a"></div><div class="tensor tensor-b"></div><div class="tensor tensor-c"></div><span>∂L / ∂w</span></div>
             </article>
@@ -194,7 +220,7 @@
           <div class="education-inner">
             <div class="education-grid">
               <div><h2 id="education-title">Education</h2></div>
-              <div class="education-detail"><p class="school">Guru Tegh Bahadur Institute of Technology</p><p class="degree">B.Tech in Computer Science</p><div class="education-meta"><span>2023 — 2027</span><span>SGPA 8.62</span><span>New Delhi</span></div><p class="coursework"><b>Coursework:</b> Machine Learning, Deep Learning, Data Structures &amp; Algorithms, Linear Algebra, Probability &amp; Statistics, Optimization, Operating Systems, Databases, Computer Architecture, Parallel Computing</p></div>
+              <div class="education-detail"><p class="school">Guru Tegh Bahadur Institute of Technology (GGSIPU)</p><p class="degree">B.Tech in Computer Science and Engineering</p><div class="education-meta"><span>2023 — Expected June 2027</span><span>New Delhi</span></div><p class="coursework"><b>Coursework:</b> Artificial Intelligence, Compiler Design, Operating Systems, Data Structures and Algorithms, and Statistics.</p></div>
             </div>
           </div>
         </section>
